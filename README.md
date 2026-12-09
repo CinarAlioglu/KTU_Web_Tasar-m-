@@ -2,8 +2,8 @@
 
 Web Tasarımı dersi kapsamında Karadeniz Teknik Üniversitesi web sitesinin kendi tasarımımızla yeniden yapılmış hâlidir. ktu.edu.tr'nin kaynak kodu kopyalanmamıştır; yalnızca içerik (birimler, haberler, sayılar, iletişim bilgileri) KTÜ'ye aittir.
 
-- **Canlı site (GitHub Pages):** _teslim günü eklenecek_
-- **Depo:** _teslim günü eklenecek_
+- **Canlı site (GitHub Pages):** https://cinaralioglu.github.io/KTU_Web_Tasar-m-/
+- **Depo:** (https://github.com/CinarAlioglu/KTU_Web_Tasar-m-)
 
 ## Grup bilgileri
 
