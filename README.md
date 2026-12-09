@@ -10,10 +10,10 @@ Web Tasarımı dersi kapsamında Karadeniz Teknik Üniversitesi web sitesinin ke
 | Grup No | 1 |
 |---|---|
 
-| Ad Soyad | Öğrenci No | Görevleri |
+| Ad Soyad | Öğrenci No 
 |---|---|---|
-| Çınar Alioğlu | 452730 | _…_ |
-| Mehmethan Şentürk | 462301 | _…_ |
+| Çınar Alioğlu | 452730 
+| Mehmethan Şentürk | 462301 
 
 ## Sayfalar
 
