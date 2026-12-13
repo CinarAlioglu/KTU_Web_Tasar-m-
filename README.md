@@ -86,7 +86,7 @@ Logo ve amblem, rehberin PDF dosyasındaki vektör çizimden SVG olarak çıkar�
 
 ## Video ve görsel kaynakları
 
-- **Hero videosu:** [KTÜ | Kampüs Turu | 4K](https://www.youtube.com/watch?v=asuHZ8T4mT0) (YouTube). Video proje klasörüne indirilerek kullanıldı, YouTube'dan gömülmedi. 4K orijinalden 45 saniyelik bir bölüm 1080p H.264 olarak sıkıştırıldı ve sesi kaldırıldı.
+- **Hero videosu:** Grup üyeleri tarafından KTÜ Kanuni Kampüsü'nde telefonla çekilen 5 videonun montajı. Videolar birleştirildi, 720p H.264 olarak sıkıştırıldı ve sesi kaldırıldı.
 - **Görseller (`img/`):** Hero videosundan alınan kareler.
 - **Logo ve amblem:** KTÜ Kurumsal Kimlik Rehberi.
 - **İçerik:** Haberler, duyurular, sayılar ve iletişim bilgileri [ktu.edu.tr](https://www.ktu.edu.tr/) (Kasım 2026); tarihçe bilgileri KTÜ tanıtım dokümanı.
